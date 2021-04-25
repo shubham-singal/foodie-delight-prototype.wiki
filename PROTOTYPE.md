@@ -23,3 +23,6 @@ If the user decides to look for chipotle in Boston the query would look like fol
 https://api.yelp.com/v3/businesses/search?term=Chipotle&location=Boston
 
 This is a GET request to the YELP API which will then return with all the chipotle's in Boston
+
+Note: Please visit the following link and select "Request Temporary access to the server" before running the protoype
+http://cors-anywhere.herokuapp.com/corsdemo 
